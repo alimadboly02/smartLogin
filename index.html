@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+
+</head>
+
+<body class="bg-black bg-gradient  text-white">
+    <div class="container vh-100 d-flex justify-content-center align-items-center ">
+        <div class="w-75 m-auto bg-dark bg-gradient shadow-lg p-5 rounded-2">
+           
+            <form target="_blank" class="w-100">
+
+                <h2 class="text-center text-primary fs-1 text-capitalize mb-5">smart Login system</h2>
+
+              <div class="m-4 ">
+                    <div class="form-floating mb-3 ">
+                        <input oninput="validateLoginEmail()"id="userLoginEmail" type="email" class="form-control bg-transparent text-white" id="floatingInput" placeholder="name@example.com">
+                        <div class="invalid-feedback">
+                        Please provide a valid userEmail.
+                        </div>
+
+                        <label class="text-white" for="floatingInput">Email address</label>
+
+                    </div>
+                    <div class="form-floating mb-3">
+
+                        <input oninput="validateLoginPassword()"id="userLoginPassword" type="password" class="  form-control bg-transparent  text-white" id="floatingPassword" placeholder="Password">
+                        <div class="invalid-feedback">
+                        Please provide a valid password
+                        </div>
+
+
+                        <label class="text-white" for="floatingPassword ">Password</label>
+
+                    </div>
+              </div>
+            </form>
+            <div id="fillData" class="d-none">
+                <p class="text-center text-danger fs-5">Please fill all the fields</p>
+            </div>
+            <div id="SuccessfulData" class="d-none">
+                <p class="text-center text-success fs-5">Login Successful</p>
+            </div>
+            <div id="errorData" class="d-none">
+                <p class="text-center text-danger fs-5">Invalid email or password</p>
+            </div>
+
+            <div class="d-flex justify-content-center align-items-center">
+                <a  onclick="login()" id="loginBtn" type="submit" class="btn btn-outline-primary w-50 m-2">Login</a>
+
+
+            </div>
+
+            <div class="d-flex justify-content-center align-items-center">
+                <p class="fs-5 text-center">don't have an account?<a href="signUp.html" class="text-decoration-none text-primary">sign up</a></p>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

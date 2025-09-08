@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up</title>
+     <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body class="bg-black bg-gradient  text-white">
+    <div class="container vh-100 d-flex justify-content-center align-items-center ">
+        <div class="w-75 m-auto bg-dark bg-gradient shadow-lg p-5 rounded-2">
+           
+            <form target="_blank" class="w-100">
+
+                <h2 class="text-center text-primary fs-1 text-capitalize mb-5">smart Login system</h2>
+
+              <div class="m-4 ">
+                    <div class="form-floating mb-3 ">
+                        <input oninput="validateName()" id="userName" type="text" class="form-control bg-transparent text-white" id="floatingInput" placeholder="name@example.com">
+
+                        <label class="text-white" for="floatingInput">user name</label>
+                         <div class="invalid-feedback">
+                        Please provide a valid userName.
+                        </div>
+
+
+                    </div>
+                    <div class="form-floating mb-3 ">
+                        <input oninput="validateEmail()" id="userEmail" type="email" class="form-control bg-transparent text-white" id="floatingInput" placeholder="name@example.com">
+                        <div class="invalid-feedback">
+                        Please provide a valid userEmail.
+                        </div>
+                        <label class="text-white" for="floatingInput">Email address</label>
+
+                    </div>
+                    <div class="form-floating">
+                        <input oninput="validatePassword()" id="userPassword" type="password" class="form-control bg-transparent text-white" id="floatingPassword" placeholder="Password">
+                        <div class="invalid-feedback">
+                        Please provide a valid password
+                        </div>
+
+
+                        <label class="text-white" for="floatingPassword ">Password</label>
+
+                    </div>
+              </div>
+            </form>
+            <p id="fillData" class="text-center text-danger d-none ">"Please fill all the fields"</p>
+            <p id="existEmail" class="text-center text-warning d-none ">Email already exists</p>
+            <p id="SuccessfulData" class="text-center text-success d-none ">"Sign Up Successful"</p>
+            <div class="d-flex justify-content-center align-items-center">
+                <a  onclick="signUp()" id="signUpBtn" type="submit" class="btn btn-outline-primary w-50 m-2 ">sign up</a> 
+
+
+
+            </div>
+
+            
+
+        </div>
+
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
